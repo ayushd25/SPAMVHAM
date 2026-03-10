@@ -15,7 +15,7 @@ import nltk
 
 app = Flask(__name__)
 
-GENAI_API_KEY = "AIzaSyCprxPvUi4zMjWJpysliRsyV20CDB8nQkQ"
+GENAI_API_KEY = "AIzaSyCpr***************syV20CDB8nQkQ"
 client = genai.Client(api_key=GENAI_API_KEY)
 
 model = joblib.load('model/spam_model.pkl')
